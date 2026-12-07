@@ -7,7 +7,7 @@ bigimg:
   - "/img/mx_pepper.jpg" : "Puerto Vallarta, MX (2017)"
 ---
 
-Originally from the Philadelphia area, I graduated from the University of Maryland in 2014 with a Bachelor of Science in mathematics and a Bachelor of Arts in economics. I continued studying economics at the University of Michigan and completed my Ph.D. in 2020. I now work as a Researcher at [Mathematica](https://www.mathematica.org/) in the Human Services division.
+Originally from the Philadelphia area, I graduated from the University of Maryland in 2014 with a Bachelor of Science in mathematics and a Bachelor of Arts in economics. I continued studying economics at the University of Michigan and completed my Ph.D. in 2020. I worked as a Researcher at [Mathematica](https://www.mathematica.org/) with a focus on foster care, child welfare, and education policy. I now work at the California Policy Lab at UCLA, focusing on homelessness.
 
 I am an applied microeconomist motivated by improving the lives of historically underserved children and youth. My research uses large administrative data and quantitative methods to engage with public policy. I am happy to be affiliated with the [Education Policy Initiative](http://www.edpolicy.umich.edu/) and [Youth Policy Lab](http://youthpolicylab.umich.edu/) at the University of Michigan.
 
