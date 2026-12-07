@@ -24,7 +24,6 @@ description: Ph.D. in Economics
 # List of links in the navigation bar
 navbar-links:
   Home: "https://max-gross.github.io/"
-  Research: "research"
   CV: "https://max-gross.github.io/website_documents/max_gross_cv.pdf" 
   About Me: "aboutme"
  
